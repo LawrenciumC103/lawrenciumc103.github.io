@@ -79,7 +79,7 @@ nav a:hover, nav a[aria-current] { color: var(--accent); text-decoration: underl
   border: 1px solid var(--line);
   background: #f0e8dc;
 }
-h1 { font: 400 clamp(2.7rem, 6vw, 4.25rem)/1.04 var(--display); letter-spacing: -.05em; }
+h1 { font: 400 clamp(2.7rem, 6vw, 4.25rem)/1.04 var(--display); letter-spacing: -.05em; word-spacing: .16em; }
 .affiliation, .item-kicker { color: var(--accent); font: 600 .85rem/1.45 var(--sans); }
 .affiliation a { color: inherit; text-decoration: none; }
 .affiliation a:hover { text-decoration: underline; }
@@ -87,7 +87,7 @@ h1 { font: 400 clamp(2.7rem, 6vw, 4.25rem)/1.04 var(--display); letter-spacing: 
 .hero .intro { margin-top: .85rem; max-width: 54rem; font-size: 1.12rem; line-height: 1.58; }
 .hero .mentors { margin-top: .65rem; max-width: 53rem; color: var(--muted); font-size: 1.05rem; line-height: 1.58; }
 
-.section { padding-block: 1.65rem 2rem; border-top: 1px solid var(--line); }
+.section { padding-block: 1.65rem 2rem; border-top: 1.5px solid #b8a48e; }
 h2, h3 { font-family: var(--display); font-weight: 400; }
 h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); letter-spacing: -.035em; line-height: 1.15; }
 h3 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.31; }
@@ -98,7 +98,7 @@ h3 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.31; }
   gap: .85rem var(--editorial-gap);
 }
 .research-item { padding-block: 1.4rem; }
-.research-item + .research-item { border-top: 1px solid var(--line); }
+.research-item + .research-item { border-top: 1px solid #e7ddcf; }
 .research-item:last-child { padding-bottom: 0; }
 .research-meta { padding-top: .15rem; color: var(--muted); font: .81rem/1.55 var(--sans); }
 .research-meta .group { margin-bottom: .38rem; color: var(--accent); font-size: .93rem; font-weight: 650; }
@@ -109,7 +109,7 @@ h3 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.31; }
 .publication h3 a { color: inherit; }
 .resource-link { margin-top: .45rem; font: .85rem/1.5 var(--sans); }
 .profile-links { display: flex; flex-wrap: wrap; gap: .2rem 1.15rem; }
-.presentations { border-top: 1px solid var(--line); margin-top: 1.15rem; padding-top: .9rem; }
+.presentations { border-top: 1px solid #e7ddcf; margin-top: 1.15rem; padding-top: .9rem; }
 .presentation-list { list-style: none; padding: 0; margin: .45rem 0 0; }
 .presentation-list li + li { margin-top: .6rem; }
 .presentation-list p { color: var(--muted); font: .8rem/1.5 var(--sans); }
@@ -195,13 +195,14 @@ h3 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.31; }
 .pure-pair { grid-template-columns: 1826fr 1370fr; }
 @media (max-width: 625px) { .pure-pair { grid-template-columns: 1fr; } }
 
-.thumb-item { display: grid; grid-template-columns: 13.5rem minmax(0, 1fr); gap: 1.5rem; align-items: start; }
-#publications > div { margin-left: calc(1.1rem - var(--editorial-gap)); }
+.thumb-item { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1.25rem; align-items: start; }
 .presentation-list li.thumb-item + li.thumb-item { margin-top: 1rem; }
 .thumb { display: block; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: #fff; }
 .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
 a.thumb:hover { border-color: var(--accent); }
 @media (max-width: 855px) { .thumb-item { grid-template-columns: 10.5rem minmax(0, 1fr); gap: 1.1rem; } }
-@media (max-width: 625px) { #publications > div { margin-left: 0; } .thumb-item { grid-template-columns: 8rem minmax(0, 1fr); gap: .85rem; } }
+@media (max-width: 625px) { .thumb-item { grid-template-columns: 8rem minmax(0, 1fr); gap: .85rem; } }
 @media print { .thumb { display: none; } .thumb-item { display: block; } }
-.hero .hero-links { margin-top: .9rem; font: .92rem/1.5 var(--sans); }
+.hero .hero-links { margin-top: 1.15rem; gap: .35rem 1.9rem; font: 600 .93rem/1.5 var(--sans); letter-spacing: .01em; }
+.hero .hero-links a { color: var(--accent); text-decoration: none; border-bottom: 1.5px solid rgba(133, 69, 47, .35); padding-bottom: .05rem; }
+.hero .hero-links a:hover, .hero .hero-links a:focus-visible { border-bottom-color: var(--accent); }

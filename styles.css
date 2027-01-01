@@ -209,3 +209,4 @@ a.thumb:hover { border-color: var(--accent); }
 .thumb-col { display: flex; flex-direction: column; gap: .3rem; }
 .thumb-cap { color: var(--muted); font: italic .72rem/1.35 var(--sans); }
 @media print { .thumb-col { display: none; } }
+.publication .citation { font-size: .93rem; line-height: 1.55; }

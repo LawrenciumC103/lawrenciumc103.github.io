@@ -194,3 +194,11 @@ h3 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.31; }
 #patents > .presentation-list { margin-top: .35rem; }
 .pure-pair { grid-template-columns: 1826fr 1370fr; }
 @media (max-width: 625px) { .pure-pair { grid-template-columns: 1fr; } }
+
+.thumb-item { display: grid; grid-template-columns: 9.75rem minmax(0, 1fr); gap: 1.1rem; align-items: start; }
+.presentation-list li.thumb-item + li.thumb-item { margin-top: 1rem; }
+.thumb { display: block; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: #fff; }
+.thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+a.thumb:hover { border-color: var(--accent); }
+@media (max-width: 625px) { .thumb-item { grid-template-columns: 6.5rem minmax(0, 1fr); gap: .8rem; } }
+@media print { .thumb { display: none; } .thumb-item { display: block; } }

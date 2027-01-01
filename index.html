@@ -21,10 +21,9 @@
       <a class="brand" href="index.html">Lawrence Cheng</a>
       <nav aria-label="Main navigation">
         <a href="#research">Research</a>
-        <a href="#publications">Publications &amp; Talks</a>
+        <a href="#publications">Publications</a>
         <a href="#teaching">Teaching</a>
         <a href="cv.html">CV</a>
-        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -35,6 +34,12 @@
       <img class="portrait" src="portrait.webp" width="540" height="651" alt="Lawrence Cheng">
       <p class="intro">I’m a senior in <a href="https://grainger.illinois.edu/academics/undergraduate/majors-and-minors/computer-engineering">Computer Engineering</a> with minors in Business and <a href="https://techmgmt.illinois.edu/">Hoeft Technology &amp; Management</a>. My research focuses on reliable, efficient machine learning for sensing and autonomy: perception systems that can judge how far their own measurements can be trusted, and do so within the compute budget of embedded hardware. I work on physics-informed LiDAR ranging and uncertainty-aware robot localization, GPU kernel optimization, and fault diagnosis in distributed AI systems.</p>
       <p class="mentors">At Illinois, I’m fortunate to work with <a href="https://grainger.illinois.edu/about/directory/faculty/rkiyer">Ravishankar K. Iyer</a> in the <a href="https://depend.csl.illinois.edu/our-research/">DEPEND Group</a> and to have worked with <a href="https://grainger.illinois.edu/about/directory/faculty/w-hwu">Wen-mei Hwu</a> and <a href="https://kunwu.me/">Kun Wu</a> in the <a href="https://github.com/illinois-impact">IMPACT Research Group</a>.</p>
+      <p class="profile-links hero-links" id="contact">
+        <a href="mailto:lrcheng2@illinois.edu">lrcheng2@illinois.edu</a>
+        <a href="Lawrence_Cheng_CV.pdf">CV (PDF)</a>
+        <a href="https://scholar.google.com/citations?user=jjVFq6pbb_sC" rel="me">Google Scholar</a>
+        <a href="https://orcid.org/0009-0006-6635-5578" rel="me">ORCID</a>
+      </p>
     </section>
 
     <section class="section wrap" id="research" aria-labelledby="research-title">
@@ -75,22 +80,22 @@
     </section>
 
     <section class="section auxiliary wrap" id="publications" aria-labelledby="publications-title">
-      <h2 id="publications-title">Publications &amp; Talks</h2>
+      <h2 id="publications-title">Publications &amp; Presentations</h2>
       <div>
         <article class="publication thumb-item">
-          <a class="thumb" href="https://doi.org/10.1109/CASE69030.2026.11704401" tabindex="-1" aria-hidden="true"><img src="case-thumb.webp" alt="Ranging-error spread at 100 m: 11.6 cm for FFT versus 1.37 cm for IQ-TCN" width="640" height="480" loading="lazy" decoding="async"></a>
+          <a class="thumb" href="https://doi.org/10.1109/CASE69030.2026.11704401" tabindex="-1" aria-hidden="true"><img src="case-thumb.webp" alt="Histograms of relative ranging error: FFT baseline versus temporal convolutional network" width="640" height="480" loading="lazy" decoding="async"></a>
           <div>
           <p class="item-kicker">IEEE CASE 2026 · Oral presentation</p>
           <h3><a href="https://doi.org/10.1109/CASE69030.2026.11704401">Improving Ranging Accuracy of FMCW LiDAR Using Temporal Convolutional Network</a></h3>
           <p><strong>Lawrence Cheng</strong> and Hua Hu. Proceedings of the 22nd IEEE International Conference on Automation Science and Engineering, pp. 151–156.</p>
-          <p class="resource-link"><a href="presentations.html#case">Talk photos and summary slide</a></p>
+          <p class="resource-link"><a href="presentations.html#case">Presentation photos and summary slide</a></p>
           </div>
         </article>
         <div class="presentations">
           <h3>Under review</h3>
           <ul class="presentation-list">
             <li class="thumb-item">
-              <span class="thumb"><img src="neuro-thumb.webp" alt="RMSE at 300 m: IQ-TCN 4.4 cm, Transformer 5.6 cm, Hilbert 6.6 cm, FFT 28.3 cm" width="640" height="480" loading="lazy" decoding="async"></span>
+              <span class="thumb"><img src="neuro-thumb.webp" alt="Ranging-error histograms at 300 m for Hilbert re-sampling, DCNN-Transformer and IQ-TCN" width="640" height="480" loading="lazy" decoding="async"></span>
               <div>
                 <p class="item-kicker">Neurocomputing · Journal</p>
                 Physics-Informed IQ-TCN: Lightweight IQ-Mapping and Dilated-TCN for Coherent Time-Series Learning with FMCW LiDAR Ranging Benchmark
@@ -98,7 +103,7 @@
               </div>
             </li>
             <li class="thumb-item">
-              <span class="thumb"><img src="icra-thumb.webp" alt="Vehicle trajectory map: Bayesian IQ-TCN tracks RTK-GPS ground truth through high-vibration gravel segments" width="640" height="480" loading="lazy" decoding="async"></span>
+              <span class="thumb"><img src="icra-thumb.webp" alt="Vehicle trajectory map comparing RTK-GPS ground truth, Bayesian IQ-TCN and IQ-TCN over high-vibration gravel segments" width="640" height="480" loading="lazy" decoding="async"></span>
               <div>
                 <p class="item-kicker">ICRA 2027 · Conference</p>
                 Robust FMCW LiDAR Perception and SLAM: An Adaptive Bayesian IQ-TCN Approach
@@ -111,7 +116,7 @@
           <h3>Research presentations</h3>
           <ul class="presentation-list">
             <li class="thumb-item">
-              <a class="thumb" href="presentations.html#urs" tabindex="-1" aria-hidden="true"><img src="urs-thumb.webp" alt="Schematic roofline: memory-bound kernels moved toward the roof by layout and fusion changes" width="640" height="480" loading="lazy" decoding="async"></a>
+              <a class="thumb" href="presentations.html#urs" tabindex="-1" aria-hidden="true"><img src="urs-thumb.webp" alt="Hierarchical roofline for an NVIDIA A100 with GEMM kernels moving toward the memory roof after fusion and layout changes" width="640" height="480" loading="lazy" decoding="async"></a>
               <div>
                 <p class="item-kicker">Illinois Undergraduate Research Symposium 2024 · Faculty Commendation</p>
                 <a href="presentations.html#urs">GPU-Accelerated CUDA Kernel Profiling, Analysis and Automation</a>
@@ -119,7 +124,7 @@
               </div>
             </li>
             <li class="thumb-item">
-              <a class="thumb" href="presentations.html#pure" tabindex="-1" aria-hidden="true"><img src="pure-thumb.webp" alt="Profiling loop: GPU kernel, Nsight profile, roofline model, bottleneck, optimise" width="640" height="480" loading="lazy" decoding="async"></a>
+              <a class="thumb" href="presentations.html#pure" tabindex="-1" aria-hidden="true"><img src="pure-thumb.webp" alt="CUDA timeline in the style of Nsight Systems: baseline kernels with launch gaps and copies versus fused kernels" width="640" height="480" loading="lazy" decoding="async"></a>
               <div>
                 <p class="item-kicker">PURE Research Symposium 2023 · Best Presentation Award</p>
                 <a href="presentations.html#pure">Automated CUDA Kernel Profiling</a>
@@ -152,15 +157,6 @@
         <p class="item-kicker">Department of Electrical and Computer Engineering · University of Illinois Urbana-Champaign · 2024–2026</p>
         <p>With <a href="https://ece.illinois.edu/about/directory/faculty/cdschmit">Professor Christopher Schmitz</a>, I mentored 30+ students across 10+ embedded-systems projects, from circuit bring-up and firmware debugging through system integration. I redesigned the lab’s month-long starter project into tracks by prior experience, so newcomers could build their footing while experienced students still had something to push against. I also pushed teams to take on assistive and community-facing projects, including a haptic navigation cane for a visually impaired user and a medication dispenser that sends Bluetooth alerts to family members.</p>
       </article>
-    </section>
-    <section class="section auxiliary wrap contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <p class="profile-links">
-        <a href="mailto:lrcheng2@illinois.edu">lrcheng2@illinois.edu</a>
-        <a href="https://orcid.org/0009-0006-6635-5578" rel="me">ORCID iD 0009-0006-6635-5578</a>
-        <a href="https://scholar.google.com/citations?user=jjVFq6pbb_sC" rel="me">Google Scholar</a>
-        <a href="Lawrence_Cheng_CV.pdf">CV (PDF)</a>
-      </p>
     </section>
   </main>
   <footer class="site-footer wrap"><p>Updated January 2027</p></footer>

@@ -145,7 +145,7 @@ h3 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.31; }
   .hero { grid-template-columns: minmax(0, 1fr) 5.75rem; column-gap: .85rem; padding-block: 1.8rem 1.6rem; }
   .hero h1 { font-size: clamp(2rem, 8.8vw, 3.25rem); }
   .hero .portrait { grid-row: 1 / span 2; align-self: center; margin-top: 0; }
-  .hero .intro, .hero .mentors { grid-column: 1 / -1; }
+  .hero .intro, .hero .mentors, .hero .hero-links { grid-column: 1 / -1; }
   .research-item, .auxiliary { grid-template-columns: 1fr; }
   .research-item { gap: .6rem; }
   .research-meta { padding-top: 0; }
@@ -195,10 +195,13 @@ h3 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.31; }
 .pure-pair { grid-template-columns: 1826fr 1370fr; }
 @media (max-width: 625px) { .pure-pair { grid-template-columns: 1fr; } }
 
-.thumb-item { display: grid; grid-template-columns: 9.75rem minmax(0, 1fr); gap: 1.1rem; align-items: start; }
+.thumb-item { display: grid; grid-template-columns: 13.5rem minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+#publications > div { margin-left: calc(1.1rem - var(--editorial-gap)); }
 .presentation-list li.thumb-item + li.thumb-item { margin-top: 1rem; }
 .thumb { display: block; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: #fff; }
-.thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; }
 a.thumb:hover { border-color: var(--accent); }
-@media (max-width: 625px) { .thumb-item { grid-template-columns: 6.5rem minmax(0, 1fr); gap: .8rem; } }
+@media (max-width: 855px) { .thumb-item { grid-template-columns: 10.5rem minmax(0, 1fr); gap: 1.1rem; } }
+@media (max-width: 625px) { #publications > div { margin-left: 0; } .thumb-item { grid-template-columns: 8rem minmax(0, 1fr); gap: .85rem; } }
 @media print { .thumb { display: none; } .thumb-item { display: block; } }
+.hero .hero-links { margin-top: .9rem; font: .92rem/1.5 var(--sans); }

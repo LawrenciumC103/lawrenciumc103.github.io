@@ -210,3 +210,7 @@ a.thumb:hover { border-color: var(--accent); }
 .thumb-cap { color: var(--muted); font: italic .72rem/1.35 var(--sans); }
 @media print { .thumb-col { display: none; } }
 .publication .citation { font-size: .93rem; line-height: 1.55; }
+.poster-pair { display: grid; grid-template-columns: 2.6fr 1fr; gap: .75rem; align-items: start; }
+.poster-pair figcaption { grid-column: 1 / -1; margin-top: 0; }
+.material .poster-pair img { width: 100%; }
+@media (max-width: 625px) { .poster-pair { grid-template-columns: 1fr; } }

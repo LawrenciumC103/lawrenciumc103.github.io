@@ -214,3 +214,5 @@ a.thumb:hover { border-color: var(--accent); }
 .poster-pair figcaption { grid-column: 1 / -1; margin-top: 0; }
 .material .poster-pair img { width: 100%; }
 @media (max-width: 625px) { .poster-pair { grid-template-columns: 1fr; } }
+.poster-stack { display: grid; gap: .75rem; }
+.material .poster-stack img { width: 100%; }

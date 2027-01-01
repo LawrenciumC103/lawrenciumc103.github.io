@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lawrence Cheng, computer engineering senior at Illinois researching dependable, efficient machine learning for sensing and autonomy.">
+  <meta name="theme-color" content="#f9f5ec">
+  <title>Lawrence Cheng | Research</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lawrence Cheng">
+  <meta property="og:description" content="Computer engineering senior at Illinois researching dependable, efficient machine learning for sensing and autonomy.">
+  <meta property="og:url" content="https://lawrenciumc103.github.io/">
+  <meta property="og:image" content="https://lawrenciumc103.github.io/portrait.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Lawrence Cheng</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications &amp; Talks</a>
+        <a href="#teaching">Teaching</a>
+        <a href="cv.html">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="home-title">
+      <h1 id="home-title">Lawrence Cheng</h1>
+      <p class="affiliation"><a href="https://ece.illinois.edu/">University of Illinois Urbana-Champaign</a></p>
+      <img class="portrait" src="portrait.webp" width="540" height="651" alt="Lawrence Cheng">
+      <p class="intro">I’m a senior in <a href="https://grainger.illinois.edu/academics/undergraduate/majors-and-minors/computer-engineering">Computer Engineering</a> with minors in Business and <a href="https://techmgmt.illinois.edu/">Hoeft Technology &amp; Management</a>. My research asks how perception systems can tell when their own measurements are unreliable under real-world noise, and how to make that judgment within the compute budget of embedded hardware. I work on physics-informed LiDAR ranging and uncertainty-aware robot localization, GPU kernel optimization, and fault diagnosis in distributed AI systems.</p>
+      <p class="mentors">At Illinois, I’m fortunate to work with <a href="https://grainger.illinois.edu/about/directory/faculty/rkiyer">Ravishankar K. Iyer</a> in the <a href="https://depend.csl.illinois.edu/our-research/">DEPEND Group</a> and to have worked with <a href="https://grainger.illinois.edu/about/directory/faculty/w-hwu">Wen-mei Hwu</a> and <a href="https://kunwu.me/">Kun Wu</a> in the <a href="https://github.com/illinois-impact">IMPACT Research Group</a>.</p>
+    </section>
+
+    <section class="section wrap" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <article class="research-item" aria-labelledby="photon-title">
+        <div class="research-meta">
+          <p class="group">Photon Logic</p>
+          <p>Machine Learning Engineer (R&amp;D)</p>
+          <p>2024–present</p>
+        </div>
+        <div class="research-copy">
+          <h3 id="photon-title">Coherent LiDAR ranging and robot localization</h3>
+          <p>Under Dr. Hua Hu, I develop signal processing and compact neural models for frequency-modulated continuous-wave (FMCW) LiDAR. My first-author <a href="https://doi.org/10.1109/CASE69030.2026.11704401">IEEE CASE paper</a> uses in-phase and quadrature (IQ) demodulation to move the beat signal to baseband, so a lightweight temporal convolutional network can jointly correct chirp nonlinearity and laser phase noise, reducing 100 m ranging error from 11.6 cm to 1.37 cm. Follow-on work, under review, propagates per-return range uncertainty into LiDAR–inertial odometry, halving trajectory error on an outdoor robot.</p>
+        </div>
+      </article>
+      <article class="research-item" aria-labelledby="depend-title">
+        <div class="research-meta">
+          <p class="group"><a href="https://depend.csl.illinois.edu/our-research/">DEPEND Group</a></p>
+          <p><a href="https://csl.illinois.edu/">Coordinated Science Laboratory</a></p>
+          <p>Undergraduate Researcher · <span class="nowrap">2026–present</span></p>
+        </div>
+        <div class="research-copy">
+          <h3 id="depend-title">Fault diagnosis in distributed AI infrastructure</h3>
+          <p>I’m developing a fault-injection testbed for time-synchronized systems at the <a href="https://www.ncsa.illinois.edu/">National Center for Supercomputing Applications</a> to measure fault propagation, detection latency, and recovery across compute, network, and timing layers. I’m also extending the group’s <a href="https://arxiv.org/abs/2512.22113">PRAXIS</a> framework by using sparse runtime telemetry to prioritize paths through service and program dependence graphs during root-cause analysis. The original paper received the <a href="https://discoveryacceleratorinstitute.grainger.illinois.edu/news/iidai-collaboration-wins-best-paper-award-at-dsn-2026-for-advancing-ai-powered-cloud-relability">DSN 2026 Best Paper Award</a>.</p>
+        </div>
+      </article>
+      <article class="research-item" aria-labelledby="impact-title">
+        <div class="research-meta">
+          <p class="group"><a href="https://github.com/illinois-impact">IMPACT Research Group</a></p>
+          <p><a href="https://csl.illinois.edu/">Coordinated Science Laboratory</a></p>
+          <p>Undergraduate Researcher · 2023–2024</p>
+        </div>
+        <div class="research-copy">
+          <h3 id="impact-title">GPU profiling and kernel optimization</h3>
+          <p>I led a four-student team that built an automated profiling workflow using NVIDIA Nsight Compute for Triton, cuBLAS, and CUTLASS kernels on A100 GPUs at NCSA. Roofline analysis of irregular matrix multiplications (GEMMs) guided operator fusion and tensor layout changes for coalesced memory access. These changes improved throughput by up to 3.2× on the memory-bound kernels we tested.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section auxiliary wrap" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications &amp; Talks</h2>
+      <div>
+        <article class="publication">
+          <p class="item-kicker">IEEE CASE 2026 · Oral presentation</p>
+          <h3><a href="https://doi.org/10.1109/CASE69030.2026.11704401">Improving Ranging Accuracy of FMCW LiDAR Using Temporal Convolutional Network</a></h3>
+          <p><strong>Lawrence Cheng</strong> and Hua Hu. Proceedings of the 22nd IEEE International Conference on Automation Science and Engineering, pp. 151–156.</p>
+          <p class="resource-link"><a href="presentations.html#case">Talk photos and summary slide</a></p>
+        </article>
+        <div class="presentations">
+          <h3>Under review</h3>
+          <ul class="presentation-list">
+            <li>
+              <p class="item-kicker">Neurocomputing · Journal</p>
+              Physics-Informed IQ-TCN: Lightweight IQ-Mapping and Dilated-TCN for Coherent Time-Series Learning with FMCW LiDAR Ranging Benchmark
+              <p><strong>Lawrence Cheng</strong> and Hua Hu</p>
+            </li>
+            <li>
+              <p class="item-kicker">ICRA 2027 · Conference</p>
+              Title withheld during double-anonymous review
+              <p><strong>Lawrence Cheng</strong> and Hua Hu</p>
+            </li>
+          </ul>
+        </div>
+        <div class="presentations">
+          <h3>Patents</h3>
+          <ul class="presentation-list">
+            <li>
+              Two U.S. provisional patent applications on neural-network FMCW LiDAR ranging and uncertainty-aware LiDAR–inertial odometry
+              <p><strong>Lawrence Cheng</strong> and Hua Hu · 2026</p>
+            </li>
+          </ul>
+        </div>
+        <div class="presentations">
+          <h3>Research presentations</h3>
+          <ul class="presentation-list">
+            <li>
+              <p class="item-kicker">Illinois Undergraduate Research Symposium 2024 · Faculty Commendation</p>
+              <a href="presentations.html#urs">Memory-Aware Layout and Operator Co-Design for Low-Latency Vision Pipelines</a>
+            </li>
+            <li>
+              <p class="item-kicker">PURE Research Symposium 2023 · Best Presentation Award</p>
+              Systematic Bottleneck Profiling and Pipeline Automation for Learning Workloads
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section auxiliary wrap" id="teaching" aria-labelledby="teaching-title">
+      <h2 id="teaching-title">Teaching</h2>
+      <article class="detail-row">
+        <h3>Head Course Assistant, Texas Instruments James Scholar Honors Lab</h3>
+        <p class="item-kicker">University of Illinois Urbana-Champaign · 2024–2026</p>
+        <p>With <a href="https://ece.illinois.edu/about/directory/faculty/cdschmit">Christopher Schmitz</a>, I mentored 30+ students across 10+ embedded-systems projects, from circuit bring-up and firmware debugging through system integration. I redesigned the month-long starter lab into two tracks by prior experience and guided assistive projects, including a haptic navigation cane and a medication dispenser with Bluetooth alerts.</p>
+      </article>
+    </section>
+    <section class="section auxiliary wrap contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p class="profile-links">
+        <a href="mailto:lrcheng2@illinois.edu">lrcheng2@illinois.edu</a>
+        <a href="https://orcid.org/0009-0006-6635-5578" rel="me">ORCID iD 0009-0006-6635-5578</a>
+      </p>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><p>Updated January 2027</p></footer>
+</body>
+</html>

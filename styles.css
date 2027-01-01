@@ -192,3 +192,5 @@ h3 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.31; }
 @media (max-width: 625px) { .photo-pair { grid-template-columns: 1fr; } }
 .material .photo-single img { width: 100%; }
 #patents > .presentation-list { margin-top: .35rem; }
+.pure-pair { grid-template-columns: 1826fr 1370fr; }
+@media (max-width: 625px) { .pure-pair { grid-template-columns: 1fr; } }

@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://lawrenciumc103.github.io/">
   <meta property="og:image" content="https://lawrenciumc103.github.io/portrait.webp">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20270102">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -32,7 +32,7 @@
       <h1 id="home-title">Lawrence Cheng</h1>
       <p class="affiliation"><a href="https://ece.illinois.edu/">Department of Electrical and Computer Engineering</a> · <a href="https://illinois.edu/">University of Illinois Urbana-Champaign</a></p>
       <img class="portrait" src="portrait.webp" width="540" height="651" alt="Lawrence Cheng">
-      <p class="intro">I’m a senior in <a href="https://grainger.illinois.edu/academics/undergraduate/majors-and-minors/computer-engineering">Computer Engineering</a> with minors in Business and <a href="https://techmgmt.illinois.edu/">Hoeft Technology &amp; Management</a>. My research focuses on reliable, efficient machine learning for sensing and autonomy: perception systems that can judge how far their own measurements can be trusted, and do so within the compute budget of embedded hardware. I work on physics-informed LiDAR ranging and uncertainty-aware robot localization, GPU kernel optimization, and fault diagnosis in distributed AI systems.</p>
+      <p class="intro">I’m a senior in <a href="https://grainger.illinois.edu/academics/undergraduate/majors-and-minors/computer-engineering">Computer Engineering</a> with minors in Business and <a href="https://techmgmt.illinois.edu/">Hoeft Technology &amp; Management</a>, applying to graduate programs for Fall 2027. My research focuses on reliable, efficient machine learning for sensing and autonomy: perception systems that can judge how far their own measurements can be trusted, and do so within the compute budget of embedded hardware. My main line of work is physics-informed FMCW LiDAR ranging and uncertainty-aware robot localization; alongside it, I have optimized GPU kernels for learning workloads and now study fault diagnosis in distributed AI systems.</p>
       <p class="mentors">At Illinois, I’m fortunate to work with <a href="https://grainger.illinois.edu/about/directory/faculty/rkiyer">Ravishankar K. Iyer</a> in the <a href="https://depend.csl.illinois.edu/our-research/">DEPEND Group</a> and to have worked with <a href="https://grainger.illinois.edu/about/directory/faculty/w-hwu">Wen-mei Hwu</a> and <a href="https://kunwu.me/">Kun Wu</a> in the <a href="https://github.com/illinois-impact">IMPACT Research Group</a>.</p>
       <p class="profile-links hero-links" id="contact">
         <a href="mailto:lrcheng2@illinois.edu">lrcheng2@illinois.edu</a>
@@ -52,7 +52,7 @@
         </div>
         <div class="research-copy">
           <h3 id="photon-title">Physics-informed FMCW LiDAR ranging and uncertainty-aware localization</h3>
-          <p>Under Dr. Hua Hu, VP of Engineering, I develop signal processing and compact neural models for frequency-modulated continuous-wave (FMCW) LiDAR. In my first-author <a href="https://doi.org/10.1109/CASE69030.2026.11704401">IEEE CASE paper</a>, I traced our prototype’s ranging error to chirp nonlinearity and laser phase noise, then used in-phase and quadrature (IQ) demodulation to move the beat signal to baseband, where a lightweight temporal convolutional network corrects both distortions jointly. At 100 m, ranging error fell from 11.6 cm with standard FFT processing to 1.37 cm. Follow-on work, now under review, estimates each return’s range uncertainty and feeds it into LiDAR–inertial odometry, halving trajectory error on an outdoor robot driving over gravel and pavement.</p>
+          <p>At Photon Logic, a LiDAR company, I work under Dr. Hua Hu, VP of Engineering, developing signal processing and compact neural models for frequency-modulated continuous-wave (FMCW) LiDAR. In my first-author <a href="https://doi.org/10.1109/CASE69030.2026.11704401">IEEE CASE paper</a>, I traced our prototype’s ranging error to chirp nonlinearity and laser phase noise, then used in-phase and quadrature (IQ) demodulation to move the beat signal to baseband, where a lightweight temporal convolutional network corrects both distortions jointly. At 100 m, ranging error fell from 11.6 cm with standard FFT processing to 1.37 cm. A journal follow-up, now under review, explains why the IQ representation makes the problem learnable and beats a DCNN-Transformer baseline at 300 m with less than 1% of its parameters. A second follow-up, also under review, estimates each return’s range uncertainty and feeds it into LiDAR–inertial odometry, halving trajectory error on an outdoor robot driving over gravel and pavement.</p>
         </div>
       </article>
       <article class="research-item" aria-labelledby="depend-title">
@@ -63,7 +63,7 @@
         </div>
         <div class="research-copy">
           <h3 id="depend-title">Fault diagnosis in distributed AI infrastructure</h3>
-          <p>With <a href="https://grainger.illinois.edu/about/directory/faculty/rkiyer">Professor Ravishankar K. Iyer</a>, I’m building a reproducible fault-injection testbed on time-synchronized AI infrastructure at the <a href="https://www.ncsa.illinois.edu/">National Center for Supercomputing Applications</a> to measure how faults propagate across compute, network, and timing layers, how quickly they are detected, and how systems recover. I’m also extending the group’s <a href="https://arxiv.org/abs/2512.22113">PRAXIS</a> framework, which received the <a href="https://discoveryacceleratorinstitute.grainger.illinois.edu/news/iidai-collaboration-wins-best-paper-award-at-dsn-2026-for-advancing-ai-powered-cloud-relability">DSN 2026 Best Paper Award</a>, so that sparse runtime telemetry can prioritize paths through service and program dependence graphs during root-cause analysis.</p>
+          <p>With <a href="https://grainger.illinois.edu/about/directory/faculty/rkiyer">Professor Ravishankar K. Iyer</a>, I’m building a reproducible fault-injection testbed on time-synchronized AI infrastructure at the <a href="https://www.ncsa.illinois.edu/">National Center for Supercomputing Applications</a>. Across GPU hosts and a time-sensitive-networking switch kept in sync by gPTP, I inject controlled faults and measure, over repeated trials, how quickly each fault is detected and how long the system takes to recover. I also contribute to the group’s <a href="https://arxiv.org/abs/2512.22113">PRAXIS</a> root-cause analysis framework, winner of the <a href="https://discoveryacceleratorinstitute.grainger.illinois.edu/news/iidai-collaboration-wins-best-paper-award-at-dsn-2026-for-advancing-ai-powered-cloud-relability">DSN 2026 Best Paper Award</a>. The first fault campaigns are under way.</p>
         </div>
       </article>
       <article class="research-item" aria-labelledby="impact-title">
@@ -74,7 +74,7 @@
         </div>
         <div class="research-copy">
           <h3 id="impact-title">GPU profiling and kernel optimization</h3>
-          <p>Advised by <a href="https://grainger.illinois.edu/about/directory/faculty/w-hwu">Professor Wen-mei Hwu</a> and mentored day to day by <a href="https://kunwu.me/">Kun Wu</a> (now at NVIDIA), I led a four-student team that built an automated profiling workflow using NVIDIA Nsight Compute for Triton, cuBLAS, and CUTLASS kernels on A100 GPUs at NCSA. Roofline analysis showed that irregular matrix multiplications (GEMMs) were limited by memory traffic rather than arithmetic, which guided operator fusion and tensor-layout changes for coalesced memory access. These changes improved throughput by up to 3.2× on the memory-bound kernels we tested.</p>
+          <p>Advised by <a href="https://grainger.illinois.edu/about/directory/faculty/w-hwu">Professor Wen-mei Hwu</a> and mentored day to day by <a href="https://kunwu.me/">Kun Wu</a> (now at NVIDIA), I led a four-student team that built an automated profiling workflow using NVIDIA Nsight Compute for Triton, cuBLAS, and CUTLASS kernels on A100 GPUs at NCSA. Roofline analysis showed that irregular matrix multiplications (GEMMs) were limited by memory traffic rather than arithmetic, which guided operator fusion and tensor-layout changes for coalesced memory access. These changes improved throughput by up to 3.2× on the memory-bound kernels we tested. In spring 2024, I carried the workflow into end-to-end vision and signal-processing pipelines, where channels-last (NHWC) tensor layouts and fused operators cut the memory traffic between stages.</p>
         </div>
       </article>
     </section>
@@ -83,7 +83,7 @@
       <h2 id="publications-title">Publications &amp; Presentations</h2>
       <div>
         <article class="publication thumb-item">
-          <a class="thumb" href="https://doi.org/10.1109/CASE69030.2026.11704401" tabindex="-1" aria-hidden="true"><img src="case-thumb.webp" alt="Beat-frequency trace over one chirp and measured ranging-error distributions at 100 m: FFT 11.6 cm versus IQ-TCN 1.37 cm" width="640" height="480" loading="lazy" decoding="async"></a>
+          <div class="thumb-col"><a class="thumb" href="https://doi.org/10.1109/CASE69030.2026.11704401" tabindex="-1" aria-hidden="true"><img src="case-thumb.webp?v=20270102" alt="Beat-frequency trace over one chirp and measured ranging-error distributions at 100 m: FFT 11.6 cm versus IQ-TCN 1.37 cm" width="640" height="480" loading="lazy" decoding="async"></a><span class="thumb-cap">Top panel illustrative; bottom from the paper’s data</span></div>
           <div>
           <p class="item-kicker">IEEE CASE 2026 · Oral presentation</p>
           <h3><a href="https://doi.org/10.1109/CASE69030.2026.11704401">Improving Ranging Accuracy of FMCW LiDAR Using Temporal Convolutional Network</a></h3>
@@ -95,7 +95,7 @@
           <h3>Under review</h3>
           <ul class="presentation-list">
             <li class="thumb-item">
-              <span class="thumb"><img src="neuro-thumb.webp" alt="RMSE at 300 m for Hilbert re-sampling, DCNN-Transformer and IQ-TCN, with parameter and FLOP counts" width="640" height="480" loading="lazy" decoding="async"></span>
+              <span class="thumb"><img src="neuro-thumb.webp?v=20270102" alt="RMSE at 300 m for Hilbert re-sampling, DCNN-Transformer and IQ-TCN, with parameter and FLOP counts" width="640" height="480" loading="lazy" decoding="async"></span>
               <div>
                 <p class="item-kicker">Neurocomputing · Journal</p>
                 Physics-Informed IQ-TCN: Lightweight IQ-Mapping and Dilated-TCN for Coherent Time-Series Learning with FMCW LiDAR Ranging Benchmark
@@ -103,7 +103,7 @@
               </div>
             </li>
             <li class="thumb-item">
-              <span class="thumb"><img src="icra-thumb.webp" alt="Vehicle trajectory map comparing RTK-GPS ground truth, Bayesian IQ-TCN and IQ-TCN over high-vibration gravel segments" width="640" height="480" loading="lazy" decoding="async"></span>
+              <span class="thumb"><img src="icra-thumb.webp?v=20270102" alt="Vehicle trajectory map comparing RTK-GPS ground truth, Bayesian IQ-TCN and IQ-TCN over high-vibration gravel segments" width="640" height="480" loading="lazy" decoding="async"></span>
               <div>
                 <p class="item-kicker">ICRA 2027 · Conference</p>
                 Robust FMCW LiDAR Perception and SLAM: An Adaptive Bayesian IQ-TCN Approach
@@ -116,7 +116,7 @@
           <h3>Research presentations</h3>
           <ul class="presentation-list">
             <li class="thumb-item">
-              <a class="thumb" href="presentations.html#urs" tabindex="-1" aria-hidden="true"><img src="urs-thumb.webp" alt="Roofline for an NCSA NVIDIA A100 with GEMM kernels moving toward the memory roof after fusion and layout changes" width="640" height="480" loading="lazy" decoding="async"></a>
+              <div class="thumb-col"><a class="thumb" href="presentations.html#urs" tabindex="-1" aria-hidden="true"><img src="urs-thumb.webp?v=20270102" alt="Roofline for an NCSA NVIDIA A100 with GEMM kernels moving toward the memory roof after fusion and layout changes" width="640" height="480" loading="lazy" decoding="async"></a><span class="thumb-cap">Illustrative schematic</span></div>
               <div>
                 <p class="item-kicker">Illinois Undergraduate Research Symposium 2024 · Faculty Commendation</p>
                 <a href="presentations.html#urs">Memory-Aware Layout and Operator Co-Design for Low-Latency Vision Pipelines</a>
@@ -124,7 +124,7 @@
               </div>
             </li>
             <li class="thumb-item">
-              <a class="thumb" href="presentations.html#pure" tabindex="-1" aria-hidden="true"><img src="pure-thumb.webp" alt="CUDA timeline in the style of Nsight Systems: baseline kernels with launch gaps and copies versus fused kernels" width="640" height="480" loading="lazy" decoding="async"></a>
+              <div class="thumb-col"><a class="thumb" href="presentations.html#pure" tabindex="-1" aria-hidden="true"><img src="pure-thumb.webp?v=20270102" alt="CUDA timeline in the style of Nsight Systems: baseline kernels with launch gaps and copies versus fused kernels" width="640" height="480" loading="lazy" decoding="async"></a><span class="thumb-cap">Illustrative schematic</span></div>
               <div>
                 <p class="item-kicker">PURE Research Symposium 2023 · Best Presentation Award</p>
                 <a href="presentations.html#pure">Systematic Bottleneck Profiling and Pipeline Automation for Learning Workloads</a>
@@ -136,7 +136,7 @@
       </div>
     </section>
     <section class="section auxiliary wrap" id="patents" aria-labelledby="patents-title">
-      <h2 id="patents-title">Patents</h2>
+      <h2 id="patents-title">Patent applications</h2>
       <ul class="presentation-list">
         <li>
           <p class="item-kicker">U.S. provisional patent application · 2026</p>
